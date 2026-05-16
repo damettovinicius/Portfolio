@@ -140,6 +140,46 @@ html {
   font-size: 15px;
 }
 
+.projetos {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+
+.projetos h2 {
+  font-size: 35px;
+}
+
+.projetos h3 {
+  font-size: 26px;
+  text-align: left;
+}
+.projetos-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.projeto-card {
+  background-color: #e8dfd1;
+  width: 260px;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.projeto-card:hover {
+  transform: translateY(-10px);
+  background-color: #d8c3a5
+}
+
+.projeto-card p {
+  text-align: left;
+  line-height: 1.6;
+}
+
 .contato {
   padding: 40px 20px;
   text-align: center;
